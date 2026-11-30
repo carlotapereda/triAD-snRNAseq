@@ -15,7 +15,7 @@ https://figshare.com/s/11102c08fd54962a4347 (private reviewer link; a public DOI
 publication). Processed data can be explored and downloaded at https://ucsftriad.org.
 Archived on Zenodo: concept DOI [10.5281/zenodo.22103492](https://doi.org/10.5281/zenodo.22103492)
 (resolves to the latest version). Version DOIs: v1.0.0 [10.5281/zenodo.22103493](https://doi.org/10.5281/zenodo.22103493);
-v1.1.0 (this release) [ZENODO_V110_DOI](https://doi.org/ZENODO_V110_DOI).
+v1.1.0 (this release) [10.5281/zenodo.24698212](https://doi.org/10.5281/zenodo.24698212).
 
 ## Software versions
 
