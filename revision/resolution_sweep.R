@@ -8,7 +8,7 @@
 # NOTE: ARI of a clustering vs the per-cell celltype labels is intentionally NOT used as the
 # headline metric: those labels are per-nucleus module-score argmax calls, so their noise (and
 # the excitatory-neuron continuum) would masquerade as clustering instability.
-# Run:  Rscript code/new/resolution_sweep.R   (from repo root)
+# Run:  Rscript revision/resolution_sweep.R   (from repo root)
 
 mem.maxVSize(vsize = 60000)
 options(future.globals.maxSize = 1e11)

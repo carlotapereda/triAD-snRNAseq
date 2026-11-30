@@ -3,7 +3,7 @@
 #  (1) a cell-type-labeled UMAP (with endothelial + mural populations labeled) -> Reviewer 1.3
 #  (2) a PCA elbow plot justifying the choice of 15 PCs -> Reviewer 2.1 / Reviewer 3.1f
 # Run AFTER the resolution sweep finishes (do not run two 19 GB loads at once on 24 GB RAM).
-# Run:  Rscript code/new/umap_and_elbow.R    (from repo root)
+# Run:  Rscript revision/umap_and_elbow.R    (from repo root)
 
 mem.maxVSize(vsize = 60000)
 options(future.globals.maxSize = 1e11)

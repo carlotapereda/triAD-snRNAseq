@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # Memory-frugal runnable version of subtype_and_oligo_validation.Rmd
-# Run headless:  Rscript code/new/subtype_and_oligo_validation.R
+# Run headless:  Rscript revision/subtype_and_oligo_validation.R
 # Key fixes for the 24 GB machine:
 #   - raise R's vector-memory ceiling at RUNTIME (env var R_MAX_VSIZE is ignored once R is running)
 #   - drop the SCT assay's dense scale.data right after load (saves several GB)

@@ -1,6 +1,6 @@
 # Extract package versions and pipeline parameters recorded inside Emouse.rds.
 # Answers Reviewer 3 (software versions) and the 15 PCs / res 0.5 vs dims 1:30 / res 0.7 discrepancy.
-# Run headless: Rscript code/new/object_provenance.R > results/csv/object_provenance.txt 2>&1
+# Run headless: Rscript revision/object_provenance.R > results/csv/object_provenance.txt 2>&1
 
 mem.maxVSize(vsize = 60000)
 suppressPackageStartupMessages(library(Seurat))

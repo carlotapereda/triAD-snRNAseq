@@ -4,7 +4,7 @@
 # (joint GLM of primary + nuisance covariates with interaction terms, at the library level so there is
 # no cell-level pseudo-replication). Mirrors the lab's PyMC beta-model pattern.
 # Run in pymc-env:
-#   /Users/carlota/miniconda3/envs/pymc-env/bin/python code/new/abundance_glm.py
+#   conda run -n pymc-env python revision/abundance_glm.py
 import warnings; warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd, pymc as pm
 from pathlib import Path
